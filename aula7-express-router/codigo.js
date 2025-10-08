@@ -4,8 +4,8 @@ const app = express();
 const port = 3000;
 
 // Importar routers
-const mainRoutes = require('./routes/main');
-const userRoutes = require('./routes/users');
+const mainRoutes = require('./routes/rotaPrincipal');
+const userRoutes = require('./routes/rotaUsuario');
 
 // Middleware global (log de acesso)
 app.use((req, res, next) => {
