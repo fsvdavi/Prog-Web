@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planetas Rochosos - Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Planetas Rochosos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cards dos planetas -->
+  <div class="container mt-4">
+    <div class="row g-4">
+      
+      <!-- Mercúrio -->
+      <div class="col-md-3">
+        <div class="card text-center text-dark" style="background-color: #c0c0c0;">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg" 
+               class="card-img-top" alt="Mercúrio">
+          <div class="card-body">
+            <h5 class="card-title">Mercúrio</h5>
+            <p class="card-text">
+              🌍 Diâmetro: 4.879 km <br>
+              🌌 Gravidade: 3,7 m/s² <br>
+              ☀️ Temperatura: -180°C a 430°C <br>
+              ⏳ Órbita: 88 dias
+            </p>
+            <a class="btn btn-dark" data-bs-toggle="collapse" href="#infoMercurio">Saiba Mais</a>
+            <div class="collapse mt-3" id="infoMercurio">
+              <p class="card-text">
+                Mercúrio é o menor e mais próximo do Sol, rico em metais e possuindo variações de temperaturas extremas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vênus -->
+      <div class="col-md-3">
+        <div class="card text-center text-dark" style="background-color: #e6b87d;">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg" 
+               class="card-img-top" alt="Vênus">
+          <div class="card-body">
+            <h5 class="card-title">Vênus</h5>
+            <p class="card-text">
+              🌍 Diâmetro: 12.104 km <br>
+              🌌 Gravidade: 8,87 m/s² <br>
+              ☀️ Temperatura: ~465°C <br>
+              ⏳ Órbita: 225 dias
+            </p>
+            <a class="btn btn-dark" data-bs-toggle="collapse" href="#infoVenus">Saiba Mais</a>
+            <div class="collapse mt-3" id="infoVenus">
+              <p class="card-text">
+                Vênus é o planeta com tamanho mais semelhante ao da Terra e é o único planeta, junto a Urano, que gira no sentido horário. 
+                Possui uma atmosfera mais de 90 vezes mais densa que a terrestre.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Terra -->
+      <div class="col-md-3">
+        <div class="card text-center text-white" style="background-color: #2b65ec;">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" 
+               class="card-img-top" alt="Terra">
+          <div class="card-body">
+            <h5 class="card-title">Terra</h5>
+            <p class="card-text">
+              🌍 Diâmetro: 12.742 km <br>
+              🌌 Gravidade: 9,8 m/s² <br>
+              ☀️ Temperatura: -88°C a 58°C <br>
+              ⏳ Órbita: 365 dias
+            </p>
+            <a class="btn btn-dark" data-bs-toggle="collapse" href="#infoTerra">Saiba Mais</a>
+            <div class="collapse mt-3" id="infoTerra">
+              <p class="card-text">
+                A Terra é o único planeta que mantém água líquida de forma estável e o único conhecido a sustentar vida.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marte -->
+      <div class="col-md-3">
+        <div class="card text-center text-white" style="background-color: #c1440e;">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" 
+               class="card-img-top" alt="Marte">
+          <div class="card-body">
+            <h5 class="card-title">Marte</h5>
+            <p class="card-text">
+              🌍 Diâmetro: 6.779 km <br>
+              🌌 Gravidade: 3,71 m/s² <br>
+              ☀️ Temperatura: -125°C a 20°C <br>
+              ⏳ Órbita: 687 dias
+            </p>
+            <a class="btn btn-dark" data-bs-toggle="collapse" href="#infoMarte">Saiba Mais</a>
+            <div class="collapse mt-3" id="infoMarte">
+              <p class="card-text">
+                Marte é conhecido como planeta vermelho devido à ferrugem  em sua superfície. 
+                Tem atmosfera rarefeita e rotação quase idêntica à da Terra, além de possuir calotas polares de gelo de água e CO2.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- fecha row -->
+  </div> <!-- fecha container -->
+
+  <!-- Jumbotron -->
+  <div class="p-5 my-4 bg-info text-dark rounded text-center">
+    <h1>Os Planetas Rochosos do Sistema Solar</h1>
+    <p>Mercúrio, Vênus, Terra e Marte são os planetas mais internos, com superfície sólida e diferentes características.</p>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="bg-light text-center py-3">
+    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png" width="40" alt="Bootstrap Logo">
+    <p class="mt-2">Feito com Bootstrap</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
