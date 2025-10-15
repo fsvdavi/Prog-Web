@@ -11,7 +11,7 @@ router.get('/about', function(req, res) {
   res.render('about', { title: 'Sobre', message: 'Esta é a página About.' });
 });
 
-/* Página Data (POST) */
+/* Página Data */
 router.post('/data', function(req, res) {
   res.render('data', { title: 'Data', message: 'Requisição POST recebida com sucesso!' });
 });

@@ -1,7 +1,7 @@
 var express = require('express');
 var router = express.Router();
 
-/* Página principal de usuários */
+/* Página de usuários */
 router.get('/', function(req, res) {
   res.render('users', { title: 'Usuários', message: 'Lista de usuários disponíveis.' });
 });
